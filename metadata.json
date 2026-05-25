@@ -1,0 +1,6 @@
+{
+  "name": "CasteqITE Systems & Engineering",
+  "description": "An elite, conversion-focused digital showcase for CasteqITE—delivering cutting-edge solutions across IT networking, security, electrical engineering, solar power, and cooling systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
