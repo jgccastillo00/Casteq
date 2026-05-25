@@ -6,7 +6,8 @@ import PortfolioView from "./components/PortfolioView";
 import AboutView from "./components/AboutView";
 import BlogView from "./components/BlogView";
 import ContactView from "./components/ContactView";
-import { Phone, Mail, MapPin, Cpu, Facebook, ExternalLink, Zap } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, ExternalLink, Zap } from "lucide-react";
+import CompanyLogo from "./components/CompanyLogo";
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<string>("home");
@@ -103,7 +104,7 @@ export default function App() {
                 onClick={() => { setActiveTab("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }}
               >
                 <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-teal-500 to-cyan-600 flex items-center justify-center text-white shadow">
-                  <Cpu className="w-5 h-5 text-white" />
+                  <CompanyLogo className="w-6 h-6 text-white" />
                 </div>
                 <div>
                   <span className="font-display font-bold text-xl tracking-tight text-white leading-none block">
@@ -174,8 +175,8 @@ export default function App() {
                 </li>
                 <li className="flex items-start">
                   <Phone className="w-4 h-4 text-cyan-400 mr-2 shrink-0 animate-pulse" />
-                  <a href="tel:+639351954547" className="hover:text-white font-semibold">
-                    +63 917 555 8821
+                  <a href="tel:+639351954547" className="hover:text-white font-semibold flex items-center">
+                    +63 935 195 4547
                   </a>
                 </li>
                 <li className="flex items-start">

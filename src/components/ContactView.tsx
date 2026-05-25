@@ -42,7 +42,7 @@ export default function ContactView({ onAddLead, prefillData }: ContactViewProps
       role: "model",
       content: prefillData 
         ? `Hello, I see you configured a system specification: **${prefillData.scale || "Custom Setup"}**. I'm your AI Engineering Advisor—ask me anything about panels calculations, CAT6 cabling certification standards, or cooling heat computations to fine-tune your proposal.`
-        : "Hello! I'm your AI Engineering Advisor at CasteqITE. Ask me anything about Solar Net-Metering, Structured cabling rules, AI CCTV storage allocations, or schedule verification audits of your Metro Manila building."
+        : "Hello! I'm your AI Engineering Advisor at Casteq IT & Engineering. Ask me anything about Solar Net-Metering, Structured cabling rules, AI CCTV storage allocations, or schedule verification audits of your Metro Manila building."
     }
   ]);
   const [userInput, setUserInput] = useState("");
@@ -135,7 +135,7 @@ export default function ContactView({ onAddLead, prefillData }: ContactViewProps
       }
     } catch (err) {
       console.error(err);
-      setMessages(prev => [...prev, { role: "model", content: "Error connecting to CasteqITE's local AI Node. Please check active services." }]);
+      setMessages(prev => [...prev, { role: "model", content: "Error connecting to Casteq IT & Engineering's local AI Node. Please check active services." }]);
     } finally {
       setAiGenerating(false);
     }
@@ -266,7 +266,7 @@ export default function ContactView({ onAddLead, prefillData }: ContactViewProps
                     <input 
                       type="tel"
                       required
-                      placeholder="e.g. +63 917 555 8821"
+                      placeholder="e.g. +63 935 195 4547"
                       value={formData.phone}
                       onChange={(e) => setFormData({...formData, phone: e.target.value})}
                       className="w-full bg-slate-950 border border-slate-800 rounded-lg p-3 text-white focus:border-teal-400 outline-none text-xs"
@@ -286,7 +286,7 @@ export default function ContactView({ onAddLead, prefillData }: ContactViewProps
                       <option value="IT & Networking">IT Structured Cabling & Routers</option>
                       <option value="CCTV & Security">Security CCTV IP Networks</option>
                       <option value="Electrical Engineering">Electrical load studies / Standby power</option>
-                      <option value="HVAC & Cooling">VRF Air Conditioning ducting</option>
+                      <option value="Enterprise WiFi System">Enterprise Grade WiFi/Networks</option>
                       <option value="Smart Automation">Biometrics smart door gates</option>
                     </select>
                   </div>
@@ -343,19 +343,19 @@ export default function ContactView({ onAddLead, prefillData }: ContactViewProps
 
             {/* Quick dialing shortcut bar for immediate action click targets */}
             <div className="pt-6 border-t border-slate-800/80 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs text-slate-400 font-sans text-left">
-              <a href="tel:+639175558821" className="p-3 bg-slate-950 rounded-xl border border-slate-850 hover:border-slate-700 transition-colors flex items-center space-x-2.5">
+              <a href="tel:+639351954547" className="p-3 bg-slate-950 rounded-xl border border-slate-850 hover:border-slate-700 transition-colors flex items-center space-x-2.5">
                 <Phone className="w-4 h-4 text-teal-400 mt-0.5" />
                 <div>
                   <p className="text-[10px] uppercase font-mono">Official Mobile</p>
-                  <p className="font-semibold text-white mt-0.5">+63 917 555 8821</p>
+                  <p className="font-semibold text-white mt-0.5">+63 935 195 4547</p>
                 </div>
               </a>
 
-              <a href="mailto:info@casteqite.ph" className="p-3 bg-slate-950 rounded-xl border border-slate-850 hover:border-slate-700 transition-colors flex items-center space-x-2.5">
+              <a href="mailto:casteq.ite@gmail.com" className="p-3 bg-slate-950 rounded-xl border border-slate-850 hover:border-slate-700 transition-colors flex items-center space-x-2.5">
                 <Mail className="w-4 h-4 text-cyan-400 mt-0.5" />
                 <div>
                   <p className="text-[10px] uppercase font-mono">Corporate Mail</p>
-                  <p className="font-semibold text-white mt-0.5">info@casteqite.ph</p>
+                  <p className="font-semibold text-white mt-0.5">casteq.ite@gmail.com</p>
                 </div>
               </a>
 

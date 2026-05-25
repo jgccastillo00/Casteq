@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import { 
   Phone, Sparkles, ShieldCheck, Zap, Network, Sun, Wind, 
-  UserCheck, ArrowRight, CheckCircle, Database, ShieldAlert, Award
+  UserCheck, ArrowRight, CheckCircle, Database, ShieldAlert, Award,
+  Wifi, Lock
 } from "lucide-react";
 import { SERVICES, TRUST_SIGNALS, PROJECTS } from "../data";
 import { ServiceCategory } from "../types";
@@ -15,9 +16,10 @@ interface HomeViewProps {
 export default function HomeView({ onNavigate, onOpenConsultation, leadsList }: HomeViewProps) {
   const [selectedSector, setSelectedSector] = useState<"all" | "Residential" | "Commercial" | "Industrial">("all");
 
-  const filteredServices = selectedSector === "all"
+  const filteredServices = (selectedSector === "all"
     ? SERVICES
-    : SERVICES.filter(s => s.marketSectors.includes(selectedSector));
+    : SERVICES.filter(s => s.marketSectors.includes(selectedSector))
+  ).filter(s => s.category !== ServiceCategory.HVAC_COOLING && s.category !== ServiceCategory.ELECTRICAL_ENG);
 
   // Helper matching Lucide icon dynamically
   const renderCategoryIcon = (iconName: string, className: string = "w-6 h-6") => {
@@ -67,7 +69,7 @@ export default function HomeView({ onNavigate, onOpenConsultation, leadsList }: 
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-                Empowering businesses across NCR and South Luzon with core systems integration—spanning structured copper networking, intelligent HD surveillance, certified commercial electrical, smart solar energy, and multi-zone VRF HVAC layouts.
+                Empowering businesses across NCR and South Luzon with core systems integration—spanning structured copper and fiber networking, intelligent HD surveillance, and smart solar energy systems.
               </p>
 
               {/* Major statistics bar */}
@@ -206,7 +208,115 @@ export default function HomeView({ onNavigate, onOpenConsultation, leadsList }: 
         </div>
       </section>
 
-      {/* 2. Focused Core Services Quick View Grid */}
+      {/* 2. One Stop. Total Protection. (Casteq Brand Banner Ribbon Section) */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
+        <div className="bg-gradient-to-r from-slate-900 via-slate-950 to-slate-900 border border-slate-800 rounded-2xl p-8 sm:p-10 shadow-2xl relative overflow-hidden text-center">
+          
+          {/* Subtle brand borders matching the company blue accents */}
+          <div className="absolute top-0 left-0 w-2 h-full bg-teal-500" />
+          <div className="absolute top-0 right-0 w-2 h-full bg-cyan-500" />
+          
+          <div className="max-w-3xl mx-auto space-y-3 mb-10 text-center">
+            <span className="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-teal-400 font-bold bg-teal-400/5 px-2.5 py-1 rounded-full border border-teal-500/10">
+              CONNECTING. SECURING. EMPOWERING.
+            </span>
+            <h2 className="font-display font-extrabold text-2xl sm:text-3xl text-white uppercase tracking-tight">
+              One Stop. Total Protection.
+            </h2>
+            <p className="text-slate-350 text-xs sm:text-sm font-sans">
+              COMPLETE SOLUTIONS FOR YOUR HOME AND BUSINESS — SECURITY PERFORMANCE SERVICE YOU CAN TRUST
+            </p>
+          </div>
+
+          {/* 6 core visual cards exactly copying the image labels and descriptions */}
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 pt-2">
+            {[
+              {
+                title: "CCTV",
+                desc1: "HD Camera Systems",
+                desc2: "24/7 Security",
+                icon: <ShieldAlert className="w-6 h-6 text-teal-400" />,
+                id: "banner-cctv"
+              },
+              {
+                title: "WIFI",
+                desc1: "Stable Connection",
+                desc2: "for Home & Business",
+                icon: <Wifi className="w-6 h-6 text-cyan-400" />,
+                id: "banner-wifi"
+              },
+              {
+                title: "IT SERVICES",
+                desc1: "Setup, Maintenance",
+                desc2: "& Technical Support",
+                icon: <Database className="w-6 h-6 text-amber-400" />,
+                id: "banner-it"
+              },
+              {
+                title: "E-FENCE",
+                desc1: "Perimeter Security",
+                desc2: "System",
+                icon: <Lock className="w-6 h-6 text-emerald-400" />,
+                id: "banner-efence"
+              },
+              {
+                title: "TELEPHONY",
+                desc1: "Smart Communication",
+                desc2: "Solutions",
+                icon: <Phone className="w-6 h-6 text-blue-400" />,
+                id: "banner-telephony"
+              },
+              {
+                title: "FIBER CABLING",
+                desc1: "High-Speed Network",
+                desc2: "Infrastructure",
+                icon: <Network className="w-6 h-6 text-indigo-400" />,
+                id: "banner-fiber"
+              }
+            ].map((item) => (
+              <div 
+                key={item.id}
+                className="bg-slate-950 p-5 rounded-xl border border-slate-850 hover:border-teal-500/30 transition-all hover:scale-[1.02] duration-300 flex flex-col items-center text-center space-y-3.5 relative overflow-hidden group shadow-md"
+              >
+                {/* Background active hover glow */}
+                <div className="absolute inset-0 bg-gradient-to-b from-teal-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
+                
+                <div className="w-12 h-12 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center group-hover:border-teal-400/20 transition-colors">
+                  {item.icon}
+                </div>
+                
+                <div className="space-y-1">
+                  <h4 className="font-display font-extrabold text-sm sm:text-base text-white tracking-wider group-hover:text-teal-300 transition-colors">
+                    {item.title}
+                  </h4>
+                  <div className="pt-2 border-t border-slate-900 group-hover:border-slate-800 transition-colors">
+                    <p className="text-[11px] text-slate-350 leading-relaxed font-sans">{item.desc1}</p>
+                    <p className="text-[11px] text-slate-400 leading-relaxed font-sans">{item.desc2}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Banner footer stamp reproducing the image trust parameters */}
+          <div className="pt-8 mt-8 border-t border-slate-800/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400">
+            <span className="flex items-center space-x-2">
+              <span className="w-1.5 h-1.5 bg-teal-400 rounded-full animate-pulse" />
+              <span>Your trusted partner, <strong className="text-white">Casteq IT & Engineering</strong></span>
+            </span>
+            <div className="flex items-center space-x-6 text-[11px]">
+              <span className="text-slate-300">★ Trusted Quality</span>
+              <span>•</span>
+              <span className="text-slate-300">★ Reliable Service</span>
+              <span>•</span>
+              <span className="text-slate-300">★ Complete Solutions</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* 3. Focused Core Services Quick View Grid */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center space-y-4 max-w-3xl mx-auto">
           <span className="text-[11px] font-mono uppercase tracking-widest text-teal-400 font-bold bg-teal-400/5 px-3 py-1 rounded-full border border-teal-500/10">
@@ -216,7 +326,7 @@ export default function HomeView({ onNavigate, onOpenConsultation, leadsList }: 
             Comprehensive Engineering & System Solutions
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">
-            We operate at the intersection of information technology, structural electrical systems, and renewable green arrays, adhering to local certifications.
+            We operate at the intersection of information technology, security protection systems, and renewable green arrays, adhering to local certifications.
           </p>
 
           {/* Sector Quick Filter Chips */}
@@ -365,7 +475,7 @@ export default function HomeView({ onNavigate, onOpenConsultation, leadsList }: 
           </h2>
           
           <p className="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
-            Avoid installation rework and penalty fees. Connect directly with our registered electrical and engineering team to evaluate solar capacity inputs and commercial cabling routes.
+            Avoid installation rework and penalty fees. Connect directly with our engineering team to evaluate solar capacity inputs and commercial cabling routes.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">

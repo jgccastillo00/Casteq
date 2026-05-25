@@ -128,7 +128,7 @@ export default function BlogView() {
             </div>
 
             <div className="pt-8 border-t border-slate-800 flex justify-between items-center text-xs text-slate-400 font-mono">
-              <span>Published by CasteqITE Engineering Newsroom</span>
+              <span>Published by Casteq IT & Engineering Newsroom</span>
               <button 
                 onClick={() => setSelectedPostId(null)}
                 className="text-emerald-400 font-bold hover:underline"

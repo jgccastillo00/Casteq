@@ -101,7 +101,7 @@ export default function ServicesView({ onOpenConsultation }: ServicesViewProps) 
       category: calcCategory,
       sector: calcSector,
       scale: currentCalcResult.scaleLabel,
-      message: `Hi CasteqITE Team, I constructed an initial system sizing estimate using your website sizing calculator: Category: ${calcCategory}, Sector: ${calcSector}, System Scale: ${currentCalcResult.scaleLabel}. I would like to schedule a formal electrical or cabling inspection of our premises to lock in a confirmed final proposal.`
+      message: `Hi Casteq IT & Engineering Team, I constructed an initial system sizing estimate using your website sizing calculator: Category: ${calcCategory}, Sector: ${calcSector}, System Scale: ${currentCalcResult.scaleLabel}. I would like to schedule a formal cabling or solar inspection of our premises to lock in a confirmed final proposal.`
     });
   };
 
@@ -238,7 +238,7 @@ export default function ServicesView({ onOpenConsultation }: ServicesViewProps) 
                 onClick={() => {
                   onOpenConsultation({
                     category: selectedService.category,
-                    message: `Hi, I am interested in CasteqITE's: ${selectedService.title}. I would like to schedule an engineering call or a site survey of our property to map this specific solution.`
+                    message: `Hi, I am interested in Casteq IT & Engineering's: ${selectedService.title}. I would like to schedule an engineering call or a site survey of our property to map this specific solution.`
                   });
                 }}
                 className="px-6 py-3 rounded-xl text-xs font-bold text-slate-900 bg-teal-400 hover:bg-teal-300 hover:scale-[1.01] active:scale-95 transition-all flex items-center space-x-1.5 shadow"

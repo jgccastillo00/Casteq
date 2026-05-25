@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import { Phone, Cpu, Menu, X, Sparkles, Zap } from "lucide-react";
+import { Phone, Menu, X, Sparkles, Zap } from "lucide-react";
+import CompanyLogo from "./CompanyLogo";
 
 interface NavbarProps {
   activeTab: string;
@@ -30,7 +31,7 @@ export default function Navbar({ activeTab, setActiveTab, onOpenConsultation }: 
             onClick={() => { setActiveTab("home"); window.scrollTo({ top: 0, behavior: "smooth" }); }}
           >
             <div className="relative flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-teal-500 to-cyan-600 shadow-lg shadow-teal-500/20 group-hover:scale-105 transition-transform duration-300">
-              <Cpu className="w-6 h-6 text-white" />
+              <CompanyLogo className="w-7 h-7 text-white" />
               <div className="absolute -top-1 -right-1 w-3.5 h-3.5 bg-amber-500 rounded-full flex items-center justify-center animate-ping">
                 <Zap className="w-2 h-2 text-white" />
               </div>
@@ -39,11 +40,11 @@ export default function Navbar({ activeTab, setActiveTab, onOpenConsultation }: 
               </div>
             </div>
             <div>
-              <span className="font-display font-bold text-2xl tracking-tight bg-gradient-to-r from-white via-slate-100 to-teal-400 bg-clip-text text-transparent">
-                Casteq<span className="text-teal-400">ITE</span>
+              <span className="font-display font-bold text-xl tracking-tight bg-gradient-to-r from-white via-slate-100 to-teal-400 bg-clip-text text-transparent">
+                Casteq<span className="text-teal-400"> IT & Engineering</span>
               </span>
-              <p className="text-[10px] font-mono text-slate-400 uppercase tracking-widest leading-none mt-0.5">
-                Systems & Engineering
+              <p className="text-[9px] font-mono text-slate-400 uppercase tracking-wider leading-none mt-0.5">
+                Casteq IT & Engineering
               </p>
             </div>
           </div>
@@ -74,7 +75,7 @@ export default function Navbar({ activeTab, setActiveTab, onOpenConsultation }: 
             
             {/* Click-to-Dial Phone Icon with stats context */}
             <a 
-              href="tel:+639175558821" 
+              href="tel:+639351954547" 
               className="flex items-center space-x-2.5 text-slate-300 hover:text-teal-400 transition-colors group"
             >
               <div className="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center group-hover:bg-slate-700 transition-colors">
@@ -82,7 +83,7 @@ export default function Navbar({ activeTab, setActiveTab, onOpenConsultation }: 
               </div>
               <div className="text-left leading-none">
                 <p className="text-[10px] font-mono text-slate-400 uppercase">Consult an Engineer</p>
-                <p className="text-sm font-semibold text-white tracking-wide mt-0.5">+63 917 555 8821</p>
+                <p className="text-sm font-semibold text-white tracking-wide mt-0.5">+63 935 195 4547</p>
               </div>
             </a>
 
@@ -140,13 +141,13 @@ export default function Navbar({ activeTab, setActiveTab, onOpenConsultation }: 
 
           <div className="pt-4 border-t border-slate-800 flex flex-col space-y-3">
             <a 
-              href="tel:+639175558821" 
+              href="tel:+639351954547" 
               className="flex items-center space-x-3 text-slate-300 p-2 rounded-xl hover:bg-slate-900 transition-colors"
             >
               <Phone className="w-5 h-5 text-teal-400" />
               <div>
                 <p className="text-[10px] font-mono text-slate-400 uppercase">Consult an Engineer</p>
-                <p className="text-sm font-semibold text-white">+63 917 555 8821</p>
+                <p className="text-sm font-semibold text-white">+63 935 195 4547</p>
               </div>
             </a>
 

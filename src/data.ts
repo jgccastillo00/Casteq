@@ -31,7 +31,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: "ai-cctv-surveillance",
-    title: "AI-Powered CCTV & Thermal Security Systems",
+    title: "IP Based Smart Motion Detection CCTV Systems",
     category: ServiceCategory.SECURITY_CCTV,
     shortDesc: "Smart multi-angle video networks with localized AI human detection, instant security alerts, and low-light visual rendering.",
     longDesc: "Move beyond passive retrospective recordings. Our smart CCTV integrations offer state-of-the-art smart analytics: tripwire detection, license plate identification, face index tracking, and automatic smart lighting triggers. We implement a local solid NVR frame backed up to resilient cloud infrastructure, giving you crisp visibility 24/7 on any mobile device.",
@@ -286,19 +286,19 @@ export const TRUST_SIGNALS = {
   ],
   testimonials: [
     {
-      quote: "CasteqITE turned our new office setup into an integrated modern workspace. The structured cabling fluke reports gave us peace of mind, and the AI CCTV alerts are incredibly responsive.",
+      quote: "Casteq IT & Engineering turned our new office setup into an integrated modern workspace. The structured cabling fluke reports gave us peace of mind, and the AI CCTV alerts are incredibly responsive.",
       author: "Maria de Leon",
       role: "Operations Manager, Apex BPO Manila",
       avatarBg: "bg-teal-600"
     },
     {
-      quote: "We installed a 10.4kWp Solar Grid with CasteqITE. Our utility bills scaled down dramatically. They handled all local net-meter approvals smoothly. Professional engineering indeed.",
+      quote: "We installed a 10.4kWp Solar Grid with Casteq IT & Engineering. Our utility bills scaled down dramatically. They handled all local net-meter approvals smoothly. Professional engineering indeed.",
       author: "Julian Castillo",
       role: "Homeowner, Ayala Alabang Estate",
       avatarBg: "bg-blue-600"
     },
     {
-      quote: "Our cold-room operations require backup power within 10 seconds. CasteqITE designed the distribution panel and standby system. Their routine thermal scans saved us from a serious electrical malfunction.",
+      quote: "Our cold-room operations require backup power within 10 seconds. Casteq IT & Engineering designed the distribution panel and standby system. Their routine thermal scans saved us from a serious electrical malfunction.",
       author: "Nestor Roxas",
       role: "Facilities Director, Fresh Logistics Cabuyao",
       avatarBg: "bg-amber-600"

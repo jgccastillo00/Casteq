@@ -1,5 +1,6 @@
 import React from "react";
-import { ShieldCheck, Cpu, HelpCircle, ThumbsUp, Building, Award, UserCheck, Phone, Mail } from "lucide-react";
+import { ShieldCheck, HelpCircle, ThumbsUp, Building, Award, UserCheck, Phone, Mail } from "lucide-react";
+import CompanyLogo from "./CompanyLogo";
 import { TRUST_SIGNALS } from "../data";
 
 export default function AboutView() {
@@ -31,7 +32,7 @@ export default function AboutView() {
               Securing System Performance Under Strict compliance.
             </h2>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              At CasteqITE, we believe that modern infrastructure is the spine of any thriving business. Too many installations in Metro Manila suffer from poor planning—resulting in unventilated server closets, risky line balance overrides, or solar panel structures that warp in typhoon seasons.
+              At Casteq IT & Engineering, we believe that modern infrastructure is the spine of any thriving business. Too many installations in Metro Manila suffer from poor planning—resulting in unventilated server closets, risky line balance overrides, or solar panel structures that warp in typhoon seasons.
             </p>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
               We started our contracting operations to redefine craftsmanship. Led by certified engineers, every copper drop represents perfect structural alignment. Every commercial backup generator panel complies strictly with the Philippine Electrical Code.
@@ -50,7 +51,7 @@ export default function AboutView() {
 
               <div className="p-5 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
                 <div className="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center">
-                  <Cpu className="w-5 h-5" />
+                  <CompanyLogo className="w-5 h-5" />
                 </div>
                 <h3 className="font-display font-bold text-lg text-white font-display">Our Vision</h3>
                 <p className="text-xs text-slate-400 leading-relaxed">
@@ -98,7 +99,7 @@ export default function AboutView() {
                 <div className="pt-4 border-t border-slate-850 text-center">
                   <p className="text-xs text-slate-400">Need immediate validation for an ongoing layout?</p>
                   <p className="font-display font-semibold text-sm text-teal-300 mt-2">Engr. J. Castillo - Senior Power Director</p>
-                  <p className="text-[11px] text-slate-500 font-mono mt-1">CasteqITE Operations Command</p>
+                  <p className="text-[11px] text-slate-500 font-mono mt-1">Casteq IT & Engineering Operations Command</p>
                 </div>
               </div>
             </div>
@@ -115,7 +116,7 @@ export default function AboutView() {
               Technical Principles
             </span>
             <h2 className="font-display font-bold text-3xl text-white">
-              Why Project Developers Prioritize CasteqITE
+              Why Project Developers Prioritize Casteq IT & Engineering
             </h2>
             <p className="text-slate-400 text-sm">
               We maintain high expectations for our technicians because system issues directly manifest as downtime or hazards.

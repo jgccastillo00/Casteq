@@ -117,15 +117,15 @@ app.post("/api/consult", async (req, res) => {
     const ai = getGenAI();
     
     // Construct system instructions
-    const systemInstruction = `You are the Pre-Sales AI Engineering Consultant at CasteqITE (founded and led by Engr. Castillo).
-CasteqITE delivers state-of-the-art infrastructure integrations in Metro Manila, Laguna, Cavite, and nearby regions.
+    const systemInstruction = `You are the Pre-Sales AI Engineering Consultant at Casteq IT & Engineering (founded and led by Engr. Castillo).
+Casteq IT & Engineering delivers state-of-the-art infrastructure integrations in Metro Manila, Laguna, Cavite, and nearby regions.
 
 Our key specialties are:
 1. IT & Structured Cabling: Fiber splicing, category copper certification, server cabinets, Cisco/Ubiquiti integrations.
-2. AI-Powered CCTV & Biometrics: Advanced surveillance, facial analytics, turnstiles, attendance payroll sync.
+2. IP Based Smart Motion Detection CCTV Systems: Smart surveillance, perimeter motion detection, turnstiles, attendance payroll sync.
 3. Electrical Engineering: Panel load calculations, professional certifications, backup generators.
 4. Solar PV Energy with Net-Metering: Monocrystalline panels, inverters compliance, grid buyback.
-5. HVAC & Variable Refrigerant Flow (VRF): Commercial active multi-zone ventilation cooling.
+5. Enterprise Grade WiFi & PABX: Office Wi-Fi 6 arrays and VoIP telephony networks.
 
 Your goal is to answer client queries with highly practical, numerically rigorous, and direct engineer-level advice.
 - When they mention solar power: Guide them on calculating rooftop space (1 kWp takes ~8-10 sqm) and potential savings.
@@ -162,13 +162,13 @@ Your goal is to answer client queries with highly practical, numerically rigorou
     res.json({
       success: true,
       text: response.text,
-      source: "CasteqITE Live AI Engine"
+      source: "Casteq IT & Engineering Live AI Engine"
     });
   } catch (error: any) {
     console.error("Gemini API error:", error);
     res.status(500).json({
       success: false,
-      error: error.message || "An error occurred with CasteqITE's AI Core."
+      error: error.message || "An error occurred with Casteq IT & Engineering's AI Core."
     });
   }
 });
@@ -178,7 +178,7 @@ function generatePrebakedAdvice(query: string, tech: any): string {
   const qLower = query.toLowerCase();
   
   if (qLower.includes("solar") || qLower.includes("sun") || (tech && tech.category === "Solar PV Energy")) {
-    return `### CasteqITE Solar PV Solution Draft
+    return `### Casteq IT & Engineering Solar PV Solution Draft
 Thank you for inquiring about our **Grid-Tied Solar System with Net-Metering**.
 
 Based on industry parameters and client averages, here is your structural estimation:
@@ -193,7 +193,7 @@ We recommend coordinating a brief, safe on-site roof inspect to review structura
   
   if (qLower.includes("cabling") || qLower.includes("network") || qLower.includes("wifi") || (tech && tech.category === "IT & Networking")) {
     return `### Structured Networking Consultation Draft
-Thank you for looking into **CasteqITE's Enterprise Networking Services**.
+Thank you for looking into **Casteq IT & Engineering's Enterprise Networking Services**.
 
 Our teams specialize in structured layouts that prevent bandwidth choke points:
 * **Certified Cable Infrastructure**: We implement UL-listed Cat6A/Cat7 copper and core OM4 fiber paths tested using a Fluke DSX-8000 analyzer.
@@ -204,24 +204,24 @@ Our teams specialize in structured layouts that prevent bandwidth choke points:
   }
   
   if (qLower.includes("cctv") || qLower.includes("camera") || qLower.includes("security") || (tech && tech.category === "CCTV & Security")) {
-    return `### CasteqITE Smart Surveillance Recommendation
+    return `### Casteq IT & Engineering Smart Surveillance Recommendation
 Protecting your business assets demands automated detection:
-1. **Camera Selection**: We recommend high-definition 4K IP Dome cameras with thermal/active low-light color imaging.
+1. **Camera Selection**: We recommend high-definition 4K IP Dome cameras with digital IP-based smart motion imaging.
 2. **AI Tripwires**: We install modern video feeds with perimeter line tripwires that ignore common interference (leaves, wind, shadows) and only alert on vehicles or human frames.
 3. **Storage Calculations**: At 15 frames per second using efficient H.265+ compression, each 4K camera draws ~40 GB of local storage daily. A 16-camera deployment needs a 12TB enterprise HDD array for 30-day backups.
 
 *Let our team design a customized security mapping blueprint for your office or residence. Use the contact form to share your building sketch!*`;
   }
 
-  return `### CasteqITE Strategic Services Brief
-Welcome to **CasteqITE Systems & Engineering**. 
+  return `### Casteq IT & Engineering Strategic Services Brief
+Welcome to **Casteq IT & Engineering**. 
 
 Our engineering office handles full-stack project integration:
 * **Information Technology**: Structured voice/data cabling, secure router switchboards, and enterprise Wi-Fi.
 * **Security & Control Systems**: Ultra-HD CCTV, facial-index turnstiles, and biometric smart door locks.
 * **Electrical Engineering**: Registered load studies, ATS standby power loops, and certified electrical contracting.
 * **Renewable Energy**: Tier-1 Rooftop Solar Net-Metering setups with local utility buyback.
-* **Climate Control**: Industrial-strength HVAC multi-cassette and VRF design layouts.
+* **Corporate WiFi & Telephony**: Structured VoIP PABX and high-capacity wireless distributions.
 
 *We stand ready to guide your project. Please drop your email and phone number in our Contact Inquiry section so our engineering team can review your requirements directly!*`;
 }
@@ -245,7 +245,7 @@ async function startServer() {
   }
 
   app.listen(PORT, "0.0.0.0", () => {
-    console.log(`CasteqITE High-Converting Server is running on http://0.0.0.0:${PORT}`);
+    console.log(`Casteq IT & Engineering High-Converting Server is running on http://0.0.0.0:${PORT}`);
     if (!process.env.GEMINI_API_KEY || process.env.GEMINI_API_KEY === "MY_GEMINI_API_KEY") {
       console.warn("⚠️  GEMINI_API_KEY not defined or placeholder. Offline Advisor active.");
     }
